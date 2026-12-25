@@ -4,7 +4,7 @@ import { KEY_DELETE } from 'keycode-js';
 import { isEmpty, last } from 'lodash';
 import { filterProps } from '../../utils';
 
-// TODO: uncomment and implement after the util updates in core are are released
+// TODO: uncomment and implement after the util updates in core are released
 // import { filterProps } from '@alteryx/ui/utils';
 
 import { CLIPBOARD_KEYS, META_KEYS, UNDO_KEYS } from './constants';
@@ -48,7 +48,7 @@ function cursorHoc(InputComponent) {
       valueDiff = valueStr.length - prevValueStr.length;
 
       /*
-        Does't change cursor position, if DELETE pressed and value decreased
+        Doesn't change cursor position, if DELETE pressed and value decreased
        */
       if (valueDiff < 0 && this.lastPressed === KEY_DELETE) {
         this.setNewPosition();
@@ -56,7 +56,7 @@ function cursorHoc(InputComponent) {
       }
 
       /*
-        Count diff at predicted value, if length of value does't change
+        Count diff at predicted value, if length of value doesn't change
        */
       if (!valueDiff && this.predictedValue) {
         const currentPoint = valueStr.indexOf('.');
@@ -101,7 +101,7 @@ function cursorHoc(InputComponent) {
     };
 
     /**
-     * Assembly excepted value according to pressed key
+     * Assemble expected value according to pressed key
      * @param value
      * @param key
      */
@@ -119,8 +119,8 @@ function cursorHoc(InputComponent) {
     };
 
     /**
-     * Check predicted value thought the passed validator
-     * if it specified
+     * Check predicted value through the passed validator
+     * if it is specified
      * @returns {*}
      */
     validatePredictedValue = () => {
@@ -146,7 +146,7 @@ function cursorHoc(InputComponent) {
     historyUpdate = value => {
       const { cursorPosition, inserts } = this;
 
-      // ignore, if changed caused by undo operation
+      // ignore, if change was caused by undo operation
       if (!this.undoes) {
         inserts.push({
           cursorPosition,
