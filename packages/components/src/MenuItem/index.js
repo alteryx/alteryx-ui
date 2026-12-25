@@ -70,7 +70,7 @@ export const styles = theme => ({
     marginTop: theme.spacing(0.75),
     color: theme.palette.action.passive
   },
-  /* Styles applied to subMenuIcon when dirction is 'rtl' */
+  /* Styles applied to subMenuIcon when direction is 'rtl' */
   rtlSubMenuIcon: {
     transform: 'rotate(-180deg)'
   }
